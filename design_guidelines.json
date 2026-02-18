@@ -1,0 +1,144 @@
+{
+  "project_name": "QR-ResQ Emergency Contact Label",
+  "design_persona": "E1: The Anti-AI Designer",
+  "theme": {
+    "mode": "dark",
+    "emotional_tone": "Cinematic, Trustworthy, High-Tech, Urgent, Human",
+    "visual_style": "Glassmorphism, Neon Glows, Deep Gradients, 3D Depth"
+  },
+  "colors": {
+    "primary": {
+      "name": "Deep Navy Blue",
+      "hex": "#0B1F3B",
+      "usage": "Main background, heavy sections"
+    },
+    "secondary": {
+      "name": "Electric Blue",
+      "hex": "#1DA1F2",
+      "usage": "Tech accents, primary buttons, glow effects"
+    },
+    "accent": {
+      "name": "Emergency Red",
+      "hex": "#FF4D4D",
+      "usage": "Urgent notifications, alerts, 'ResQ' branding"
+    },
+    "brand_gold": {
+      "name": "Trust Gold",
+      "hex": "#F5C518",
+      "usage": "Logo accents, premium badges, 5-star ratings"
+    },
+    "neutral": {
+      "white": "#F8FAFC",
+      "gray": "#94A3B8",
+      "black": "#020617"
+    },
+    "gradients": {
+      "hero_overlay": "linear-gradient(180deg, rgba(11,31,59,0.8) 0%, rgba(2,6,23,1) 100%)",
+      "glow_blue": "radial-gradient(circle, rgba(29,161,242,0.4) 0%, rgba(29,161,242,0) 70%)",
+      "glow_red": "radial-gradient(circle, rgba(255,77,77,0.3) 0%, rgba(255,77,77,0) 70%)"
+    }
+  },
+  "typography": {
+    "font_family": {
+      "headings": "Barlow Condensed, sans-serif",
+      "body": "Inter, sans-serif",
+      "kannada": "Noto Sans Kannada, sans-serif"
+    },
+    "rules": {
+      "headings": "Uppercase, tracking-tight, heavy weights (700-900). Use for impact.",
+      "body": "Clean, readable, generous line-height (1.6).",
+      "bilingual": "Ensure container widths are flexible. Kannada text is often 20-30% wider than English."
+    }
+  },
+  "layout_strategy": {
+    "container_width": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "spacing": "Generous. Use p-8 to p-24 for section vertical spacing.",
+    "grid_system": "Bento Grid (Mode A) for features. Asymmetrical layouts to break monotony.",
+    "mobile_first": "Sticky CTA bar at bottom on mobile (z-50). Stacked grids."
+  },
+  "visual_enhancers": {
+    "glassmorphism": "backdrop-blur-xl bg-white/5 border border-white/10 shadow-2xl",
+    "shadows": {
+      "glow_blue": "0 0 40px -10px rgba(29,161,242,0.5)",
+      "glow_red": "0 0 40px -10px rgba(255,77,77,0.4)",
+      "card_hover": "0 20px 40px -12px rgba(0,0,0,0.5)"
+    },
+    "textures": "Subtle noise overlay (opacity 0.03) on solid backgrounds to prevent banding.",
+    "borders": "1px solid rgba(255,255,255,0.1)"
+  },
+  "components": {
+    "hero_section": {
+      "type": "Cinematic",
+      "features": [
+        "CSS Rain Animation (mandatory)",
+        "Blurred background lights (ambulance/city)",
+        "3D Floating Product Card (Tilt effect)",
+        "Headline: 'In an Emergency, Seconds Decide Everything.'"
+      ]
+    },
+    "bilingual_toggle": {
+      "position": "Top Right (Fixed/Sticky Header)",
+      "style": "Pill shape, glassmorphism, active state filled white text-black"
+    },
+    "notification_popup": {
+      "animation": "Slide in from top-right (desktop) or top (mobile)",
+      "content": "⚠️ Emergency Contact Notified",
+      "style": "Red glow border, dark background, audible 'ping' visual cue"
+    },
+    "features_grid": {
+      "style": "Bento Grid",
+      "cards": "Glass effect, icon glows on hover, 3D tilt"
+    },
+    "product_showcase": {
+      "style": "3D Perspective",
+      "interaction": "Rotates on scroll or mouse move",
+      "glow": "Pulsing animation behind the QR label"
+    }
+  },
+  "images": {
+    "hero_background": {
+      "url": "https://images.unsplash.com/photo-1761344175797-047f049c9b32?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwxfHxyYWlueSUyMG5pZ2h0JTIwY2l0eSUyMHN0cmVldCUyMGJsdXJyZWQlMjBsaWdodHMlMjBjaW5lbWF0aWN8ZW58MHx8fHwxNzcxNDA5MTg2fDA&ixlib=rb-4.1.0&q=85",
+      "alt": "Rainy night city street with blurred lights",
+      "usage": "Hero section background with dark overlay"
+    },
+    "trust_family": {
+      "url": "https://images.pexels.com/photos/9346147/pexels-photo-9346147.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Happy Indian family",
+      "usage": "Testimonials or 'Why it matters' section"
+    },
+    "product_context_car": {
+      "url": "https://images.pexels.com/photos/22815341/pexels-photo-22815341.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Car windshield with sticker",
+      "usage": "How it works or product placement example"
+    },
+    "product_context_bike": {
+      "url": "https://images.unsplash.com/photo-1643646693158-c9370b7599de?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODl8MHwxfHNlYXJjaHwzfHxtb3RvcmN5Y2xlJTIwaGVsbWV0JTIwY2xvc2UlMjB1cHxlbnwwfHx8fDE3NzE0MDkxOTB8MA&ixlib=rb-4.1.0&q=85",
+      "alt": "Motorcycle helmet on road",
+      "usage": "Bike safety context"
+    }
+  },
+  "assets": {
+    "icons": "Lucide React (e.g., ShieldAlert, QrCode, PhoneCall, HeartHandshake)",
+    "logo_placeholder": "Text 'QR-ResQ' with Shield Icon (Gold/Navy)"
+  },
+  "animations": {
+    "library": "Framer Motion",
+    "types": {
+      "fade_up": "initial={{opacity:0, y:20}} whileInView={{opacity:1, y:0}} transition={{duration:0.6}}",
+      "scale_hover": "whileHover={{scale:1.05}} whileTap={{scale:0.95}}",
+      "pulse": "animate={{boxShadow: ['0 0 0px rgba(29,161,242,0)', '0 0 20px rgba(29,161,242,0.5)', '0 0 0px rgba(29,161,242,0)']}}"
+    }
+  },
+  "accessibility": {
+    "contrast": "Ensure text over images has 'bg-black/50' or similar scrim.",
+    "focus_states": "Visible focus rings in Electric Blue.",
+    "alt_text": "Mandatory for all images.",
+    "reduced_motion": "Respect 'prefers-reduced-motion' media query."
+  },
+  "universal_guidelines": {
+    "do_not_use": ["Gradients as text color", "Default blue shades", "Rounded-full buttons (use rounded-lg or rounded-xl for tech feel)"],
+    "must_do": ["Use 'data-testid' for all interactables", "Mobile-first approach", "Check contrast ratios"],
+    "code_style": "Functional components, Tailwind CSS utility classes, Shadcn UI for complex interactives (Dialog, Accordion)."
+  },
+  "instructions_to_main_agent": "1. Install 'lucide-react' and 'framer-motion'. 2. Create the 'Hero' component first with the rain effect. 3. Implement the 'BilingualToggle' using a React Context. 4. Use the provided image URLs. 5. Ensure the 'Buy Now' button is sticky on mobile screens."
+}
