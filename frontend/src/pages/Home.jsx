@@ -150,7 +150,7 @@ export default function Home() {
                     className="w-full rounded-xl"
                   />
                   {/* Genuine Badge */}
-                  <div className="absolute -top-3 -right-3 bg-[#F5C518] text-[#0B1F3B] font-black text-xs px-3 py-1 rounded-full shadow-lg">
+                  <div className="absolute -top-3 -right-3 bg-[#1DA1F2] text-white font-bold text-xs px-3 py-1 rounded-full shadow-lg">
                     GENUINE
                   </div>
                   {/* Price Badge */}
