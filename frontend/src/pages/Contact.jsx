@@ -126,7 +126,7 @@ export default function Contact() {
             className="lg:col-span-3"
           >
             <div className="glass-card p-8">
-              <h2 className="font-heading font-bold text-2xl uppercase mb-6 text-white">Send Us a Message</h2>
+              <h2 className="font-heading font-bold text-2xl tracking-tight mb-6 text-white">Send Us a Message</h2>
 
               {status === "success" && (
                 <div className="mb-5 flex items-center gap-3 bg-[#1DA1F2]/10 border border-[#1DA1F2]/30 rounded-xl p-4" data-testid="contact-success">

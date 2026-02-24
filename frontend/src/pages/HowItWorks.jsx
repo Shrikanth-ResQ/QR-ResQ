@@ -95,7 +95,7 @@ export default function HowItWorks() {
                     <span className="font-heading font-black text-5xl" style={{ color: step.color }}>{step.num}</span>
                     <div className="h-px flex-1" style={{ background: `linear-gradient(90deg, ${step.color}50, transparent)` }} />
                   </div>
-                  <h2 className="font-heading font-black text-3xl uppercase mb-3" style={{ color: step.color }}>{step.title}</h2>
+                  <h2 className="font-heading font-bold text-2xl tracking-tight mb-2" style={{ color: step.color }}>{step.title}</h2>
                   <p className="text-white/60 text-base mb-5 leading-relaxed">{step.desc}</p>
                   <ul className="space-y-2">
                     {step.details.map((d) => (
@@ -160,7 +160,7 @@ export default function HowItWorks() {
               viewport={{ once: true }}
               transition={{ duration: 0.7 }}
             >
-              <h2 className="font-heading font-black text-3xl sm:text-4xl uppercase mb-5 text-[#1DA1F2]">What is QR-ResQ?</h2>
+              <h2 className="font-heading font-bold text-2xl tracking-tight mb-5 text-[#1DA1F2]">What is QR-ResQ?</h2>
               <ul className="space-y-4">
                 {whyItems.map((item, i) => (
                   <li key={i} className="flex items-start gap-3 text-white/65 text-sm leading-relaxed">

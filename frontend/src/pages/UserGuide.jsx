@@ -56,7 +56,7 @@ export default function UserGuide() {
 
                   {/* Content */}
                   <div className="glass-card p-6 flex-1">
-                    <h3 className="font-heading font-black text-2xl uppercase mb-2" style={{ color: step.color }}>{step.title}</h3>
+                    <h3 className="font-heading font-semibold text-xl tracking-tight mb-2" style={{ color: step.color }}>{step.title}</h3>
                     <p className="text-white/60 text-sm leading-relaxed mb-4">{step.desc}</p>
                     <ul className="space-y-2">
                       {step.tips.map((tip) => (

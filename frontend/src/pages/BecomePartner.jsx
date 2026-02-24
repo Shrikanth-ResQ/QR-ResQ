@@ -97,7 +97,7 @@ export default function BecomePartner() {
               <div className="w-10 h-10 rounded-xl bg-[#F5C518]/15 flex items-center justify-center">
                 <Users size={18} className="text-[#F5C518]" />
               </div>
-              <h2 className="font-heading font-bold text-2xl uppercase text-white">Partner Application</h2>
+              <h2 className="font-heading font-bold text-2xl tracking-tight mb-6 text-white">Partner Application</h2>
             </div>
 
             {status === "success" && (
