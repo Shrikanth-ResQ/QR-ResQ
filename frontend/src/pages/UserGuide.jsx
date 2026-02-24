@@ -13,10 +13,10 @@ export default function UserGuide() {
 
   const steps = [
     { num: "01", title: t.guide1_title, desc: t.guide1_desc, color: "#1DA1F2", tips: ["Order on our website or through Razorpay link", "Payment is 100% secure via Razorpay", "You will receive a unique QR label by post"] },
-    { num: "02", title: t.guide2_title, desc: t.guide2_desc, color: "#F5C518", tips: ["Call or WhatsApp our support team", "Provide your label serial number", "Register up to 3 emergency contacts"] },
+    { num: "02", title: t.guide2_title, desc: t.guide2_desc, color: "#1DA1F2", tips: ["Call or WhatsApp our support team", "Provide your label serial number", "Register up to 3 emergency contacts"] },
     { num: "03", title: t.guide3_title, desc: t.guide3_desc, color: "#FF4D4D", tips: ["Wipe the surface clean and dry", "Peel off the backing carefully", "Press firmly for 30 seconds", "Best placed on windshield inside or bumper outside"] },
     { num: "04", title: t.guide4_title, desc: t.guide4_desc, color: "#1DA1F2", tips: ["Open your phone camera", "Point at the QR code", "It should connect to your registered contact", "If it doesn't, contact support immediately"] },
-    { num: "05", title: t.guide5_title, desc: t.guide5_desc, color: "#F5C518", tips: ["Contact support anytime via WhatsApp or email", "Updates are free of cost", "No limit on how many times you can update"] },
+    { num: "05", title: t.guide5_title, desc: t.guide5_desc, color: "#1DA1F2", tips: ["Contact support anytime via WhatsApp or email", "Updates are free of cost", "No limit on how many times you can update"] },
   ];
 
   return (
