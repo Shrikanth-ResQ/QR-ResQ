@@ -79,7 +79,7 @@ export default function Home() {
               {/* Headline */}
               <motion.h1
                 variants={fadeUp}
-                className="font-heading font-black text-4xl sm:text-5xl lg:text-6xl xl:text-7xl leading-tight uppercase tracking-tight mb-5"
+                className="font-heading font-bold text-4xl sm:text-5xl lg:text-6xl xl:text-7xl leading-tight tracking-tight mb-5"
               >
                 {t.hero_headline}
               </motion.h1>
@@ -196,7 +196,7 @@ export default function Home() {
             variants={fadeUp}
             className="text-center mb-14"
           >
-            <h2 className="font-heading font-black text-3xl sm:text-4xl lg:text-5xl uppercase mb-3">{t.features_title}</h2>
+            <h2 className="font-heading font-bold text-3xl sm:text-4xl lg:text-5xl tracking-tight mb-3">{t.features_title}</h2>
             <p className="text-white/50 text-base max-w-xl mx-auto">{t.features_sub}</p>
           </motion.div>
 
