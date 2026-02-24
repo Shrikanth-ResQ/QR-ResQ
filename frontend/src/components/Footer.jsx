@@ -23,12 +23,14 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10 mb-12">
           {/* Brand */}
           <div>
-            <div className="mb-4">
-              <span className="text-3xl font-black">
-                <span className="text-[#F5C518]">QR-</span>
-                <span className="text-[#FF4D4D]">ResQ</span>
-              </span>
-              <p className="text-[#1DA1F2] text-xs tracking-widest uppercase mt-1">Ring and Rescue</p>
+            <div className="mb-5">
+              <div className="bg-white rounded-2xl px-3 py-2 inline-block shadow-lg mb-3">
+                <img
+                  src="https://customer-assets.emergentagent.com/job_qr-resq-emergency/artifacts/gm0u4le8_final%20psd%20new%201.jpg"
+                  alt="QR-ResQ Ring and Rescue"
+                  className="h-12 w-auto object-contain"
+                />
+              </div>
             </div>
             <p className="text-white/50 text-sm leading-relaxed mb-5">{t.footer_tagline}</p>
             <a
