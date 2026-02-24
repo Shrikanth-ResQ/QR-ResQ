@@ -404,7 +404,7 @@ export default function Home() {
                 {/* Stars */}
                 <div className="flex gap-1 mb-4">
                   {[...Array(5)].map((_, s) => (
-                    <Star key={s} size={14} className="text-[#F5C518] fill-[#F5C518]" />
+                    <Star key={s} size={14} className="text-[#1DA1F2] fill-[#1DA1F2]" />
                   ))}
                 </div>
                 <p className="text-white/70 text-sm leading-relaxed mb-5 italic">"{t_item.text}"</p>
@@ -441,7 +441,7 @@ export default function Home() {
             {/* Price */}
             <div className="mb-2">
               <span className="text-white/40 text-sm line-through mr-2">₹1,499</span>
-              <span className="text-[#F5C518] text-xs font-bold bg-[#F5C518]/10 px-2 py-0.5 rounded">LAUNCH OFFER</span>
+              <span className="text-[#1DA1F2] text-xs font-bold bg-[#1DA1F2]/10 border border-[#1DA1F2]/20 px-2 py-0.5 rounded">LAUNCH OFFER</span>
             </div>
             <div className="text-6xl sm:text-7xl font-heading font-black text-[#1DA1F2] mb-1">{t.price_amount}</div>
             <div className="text-white/50 text-sm mb-2">{t.price_sub}</div>
