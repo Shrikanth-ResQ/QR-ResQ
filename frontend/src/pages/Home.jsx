@@ -389,7 +389,7 @@ export default function Home() {
             variants={fadeUp}
             className="text-center mb-14"
           >
-            <h2 className="font-heading font-black text-3xl sm:text-4xl lg:text-5xl uppercase mb-3">{t.testimonials_title}</h2>
+            <h2 className="font-heading font-bold text-3xl sm:text-4xl lg:text-5xl tracking-tight mb-3">{t.testimonials_title}</h2>
           </motion.div>
 
           <motion.div
