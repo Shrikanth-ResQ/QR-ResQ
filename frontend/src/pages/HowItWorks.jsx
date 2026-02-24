@@ -68,7 +68,7 @@ export default function HowItWorks() {
             <motion.span variants={fadeUp} className="inline-block text-[#1DA1F2] text-xs font-bold uppercase tracking-widest mb-4">
               — Step by Step —
             </motion.span>
-            <motion.h1 variants={fadeUp} className="font-heading font-black text-4xl sm:text-5xl lg:text-6xl uppercase mb-5">
+            <motion.h1 variants={fadeUp} className="font-heading font-bold text-4xl sm:text-5xl lg:text-6xl tracking-tight mb-5">
               {t.how_title}
             </motion.h1>
             <motion.p variants={fadeUp} className="text-white/55 text-lg">{t.how_sub}</motion.p>

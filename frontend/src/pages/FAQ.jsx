@@ -36,7 +36,7 @@ export default function FAQ() {
             <motion.span variants={fadeUp} className="inline-block text-[#1DA1F2] text-xs font-bold uppercase tracking-widest mb-4">
               — Got Questions? —
             </motion.span>
-            <motion.h1 variants={fadeUp} className="font-heading font-black text-4xl sm:text-5xl lg:text-6xl uppercase mb-4">
+            <motion.h1 variants={fadeUp} className="font-heading font-bold text-4xl sm:text-5xl lg:text-6xl tracking-tight mb-4">
               {t.faq_title}
             </motion.h1>
             <motion.p variants={fadeUp} className="text-white/55 text-base">{t.faq_sub}</motion.p>

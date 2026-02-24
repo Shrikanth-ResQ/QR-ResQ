@@ -51,7 +51,7 @@ export default function BecomePartner() {
             <motion.span variants={fadeUp} className="inline-block text-[#F5C518] text-xs font-bold uppercase tracking-widest mb-4">
               — Grow With Us —
             </motion.span>
-            <motion.h1 variants={fadeUp} className="font-heading font-black text-4xl sm:text-5xl uppercase mb-4">
+            <motion.h1 variants={fadeUp} className="font-heading font-bold text-4xl sm:text-5xl tracking-tight mb-4">
               {t.partner_title}
             </motion.h1>
             <motion.p variants={fadeUp} className="text-white/55 text-base max-w-xl mx-auto">{t.partner_sub}</motion.p>

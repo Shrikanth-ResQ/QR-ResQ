@@ -39,7 +39,7 @@ export default function Contact() {
             <motion.span variants={fadeUp} className="inline-block text-[#1DA1F2] text-xs font-bold uppercase tracking-widest mb-4">
               — We're Here For You —
             </motion.span>
-            <motion.h1 variants={fadeUp} className="font-heading font-black text-4xl sm:text-5xl uppercase mb-4">
+            <motion.h1 variants={fadeUp} className="font-heading font-bold text-4xl sm:text-5xl tracking-tight mb-4">
               {t.contact_title}
             </motion.h1>
             <motion.p variants={fadeUp} className="text-white/55 text-base">{t.contact_sub}</motion.p>
