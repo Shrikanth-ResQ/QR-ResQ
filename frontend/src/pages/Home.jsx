@@ -34,10 +34,10 @@ export default function Home() {
 
   const features = [
     { icon: QrCode, title: t.feat1_title, desc: t.feat1_desc, color: "#1DA1F2", glow: "rgba(29,161,242,0.15)" },
-    { icon: Lock, title: t.feat2_title, desc: t.feat2_desc, color: "#F5C518", glow: "rgba(245,197,24,0.1)" },
+    { icon: Lock, title: t.feat2_title, desc: t.feat2_desc, color: "#1DA1F2", glow: "rgba(29,161,242,0.12)" },
     { icon: Clock, title: t.feat3_title, desc: t.feat3_desc, color: "#FF4D4D", glow: "rgba(255,77,77,0.1)" },
     { icon: Award, title: t.feat4_title, desc: t.feat4_desc, color: "#1DA1F2", glow: "rgba(29,161,242,0.15)" },
-    { icon: PhoneCall, title: t.feat5_title, desc: t.feat5_desc, color: "#F5C518", glow: "rgba(245,197,24,0.1)" },
+    { icon: PhoneCall, title: t.feat5_title, desc: t.feat5_desc, color: "#1DA1F2", glow: "rgba(29,161,242,0.12)" },
     { icon: Car, title: t.feat6_title, desc: t.feat6_desc, color: "#FF4D4D", glow: "rgba(255,77,77,0.1)" },
   ];
 
@@ -255,7 +255,7 @@ export default function Home() {
 
             {[
               { num: "01", title: t.step1_title, desc: t.step1_desc, icon: QrCode, color: "#1DA1F2" },
-              { num: "02", title: t.step2_title, desc: t.step2_desc, icon: Car, color: "#F5C518" },
+              { num: "02", title: t.step2_title, desc: t.step2_desc, icon: Car, color: "#1DA1F2" },
               { num: "03", title: t.step3_title, desc: t.step3_desc, icon: ShieldAlert, color: "#FF4D4D" },
             ].map((step) => (
               <motion.div key={step.num} variants={fadeUp} className="text-center">
