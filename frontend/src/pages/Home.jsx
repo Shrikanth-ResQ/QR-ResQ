@@ -221,7 +221,7 @@ export default function Home() {
                 >
                   <feat.icon size={22} style={{ color: feat.color }} />
                 </div>
-                <h3 className="font-heading font-bold text-xl mb-2 uppercase">{feat.title}</h3>
+                <h3 className="font-heading font-semibold text-lg mb-2">{feat.title}</h3>
                 <p className="text-white/55 text-sm leading-relaxed">{feat.desc}</p>
               </motion.div>
             ))}
@@ -239,7 +239,7 @@ export default function Home() {
             variants={fadeUp}
             className="text-center mb-14"
           >
-            <h2 className="font-heading font-black text-3xl sm:text-4xl lg:text-5xl uppercase mb-3">{t.how_title}</h2>
+            <h2 className="font-heading font-bold text-3xl sm:text-4xl lg:text-5xl tracking-tight mb-3">{t.how_title}</h2>
             <p className="text-white/50 text-base">{t.how_sub}</p>
           </motion.div>
 
