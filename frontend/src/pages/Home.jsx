@@ -332,7 +332,7 @@ export default function Home() {
                     {uc.num}
                   </span>
                   <div>
-                    <h3 className="font-heading font-bold text-xl uppercase mb-1" style={{ color: uc.color }}>{uc.title}</h3>
+                    <h3 className="font-heading font-semibold text-xl mb-1" style={{ color: uc.color }}>{uc.title}</h3>
                     <p className="text-white/55 text-sm">{uc.desc}</p>
                   </div>
                 </motion.div>
@@ -352,7 +352,7 @@ export default function Home() {
             variants={fadeUp}
             className="text-center mb-12"
           >
-            <h2 className="font-heading font-black text-3xl sm:text-4xl lg:text-5xl uppercase mb-3">The Product</h2>
+            <h2 className="font-heading font-bold text-3xl sm:text-4xl tracking-tight mb-3">The Product</h2>
             <p className="text-white/50 text-base">Premium quality — Built for Indian roads</p>
           </motion.div>
 
