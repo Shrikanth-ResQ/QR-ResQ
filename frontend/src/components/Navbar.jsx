@@ -41,13 +41,13 @@ export default function Navbar() {
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between">
         {/* Logo */}
-        <Link to="/" className="flex items-center gap-2 flex-shrink-0" data-testid="nav-logo">
-          <div className="flex flex-col leading-none">
-            <span className="text-xl sm:text-2xl font-black tracking-tight">
-              <span className="text-[#F5C518]">QR-</span>
-              <span className="text-[#FF4D4D]">ResQ</span>
-            </span>
-            <span className="text-[10px] text-white/40 tracking-widest uppercase">Ring and Rescue</span>
+        <Link to="/" className="flex items-center flex-shrink-0" data-testid="nav-logo">
+          <div className="bg-white rounded-xl px-2 py-1 shadow-lg">
+            <img
+              src="https://customer-assets.emergentagent.com/job_qr-resq-emergency/artifacts/gm0u4le8_final%20psd%20new%201.jpg"
+              alt="QR-ResQ Ring and Rescue"
+              className="h-10 w-auto object-contain"
+            />
           </div>
         </Link>
 
