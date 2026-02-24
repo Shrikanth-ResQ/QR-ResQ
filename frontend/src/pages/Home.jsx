@@ -267,7 +267,7 @@ export default function Home() {
                     {step.num.slice(1)}
                   </span>
                 </div>
-                <h3 className="font-heading font-bold text-2xl uppercase mb-2">{step.title}</h3>
+                <h3 className="font-heading font-semibold text-xl mb-2">{step.title}</h3>
                 <p className="text-white/55 text-sm leading-relaxed">{step.desc}</p>
               </motion.div>
             ))}
@@ -301,7 +301,7 @@ export default function Home() {
             variants={fadeUp}
             className="text-center mb-14"
           >
-            <h2 className="font-heading font-black text-3xl sm:text-4xl lg:text-5xl uppercase mb-3">{t.usecases_title}</h2>
+            <h2 className="font-heading font-bold text-3xl sm:text-4xl lg:text-5xl tracking-tight mb-3">{t.usecases_title}</h2>
           </motion.div>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
