@@ -44,7 +44,7 @@ export default function Navbar() {
         <Link to="/" className="flex items-center flex-shrink-0" data-testid="nav-logo">
           <div className="bg-white rounded-xl px-2 py-1 shadow-lg">
             <img
-              src="https://customer-assets.emergentagent.com/job_qr-resq-emergency/artifacts/gm0u4le8_final%20psd%20new%201.jpg"
+              src="https://customer-assets.emergentagent.com/job_qr-resq-emergency/artifacts/p24p04zo_crop.jpg"
               alt="QR-ResQ Ring and Rescue"
               className="h-10 w-auto object-contain"
             />

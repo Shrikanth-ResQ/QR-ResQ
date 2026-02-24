@@ -26,7 +26,7 @@ export default function Footer() {
             <div className="mb-5">
               <div className="bg-white rounded-2xl px-3 py-2 inline-block shadow-lg mb-3">
                 <img
-                  src="https://customer-assets.emergentagent.com/job_qr-resq-emergency/artifacts/gm0u4le8_final%20psd%20new%201.jpg"
+                  src="https://customer-assets.emergentagent.com/job_qr-resq-emergency/artifacts/p24p04zo_crop.jpg"
                   alt="QR-ResQ Ring and Rescue"
                   className="h-12 w-auto object-contain"
                 />
