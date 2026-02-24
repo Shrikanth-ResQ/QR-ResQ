@@ -84,7 +84,11 @@
 
 ## What's Been Implemented
 
-### 2026-02 — Initial MVP
+### 2026-02 — Design Polish
+- Replaced Barlow Condensed with Space Grotesk (professional, modern heading font)
+- Removed all yellow/gold (#F5C518) from UI — strict Navy + Electric Blue + Emergency Red palette
+- Removed uppercase from all main headings — cleaner, more readable
+- Updated all feature, step, use-case, partner, guide color accents to Electric Blue / Emergency Red only
 - Full 7-page bilingual website
 - Cinematic hero with AI-generated rainy night background
 - User-provided product images integrated throughout
