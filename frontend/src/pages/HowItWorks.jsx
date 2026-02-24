@@ -28,7 +28,7 @@ export default function HowItWorks() {
     },
     {
       num: "02",
-      color: "#F5C518",
+      color: "#1DA1F2",
       title: t.step2_title,
       desc: t.step2_desc,
       details: [

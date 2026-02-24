@@ -30,7 +30,7 @@ export default function BecomePartner() {
 
   const benefits = [
     { icon: TrendingUp, title: t.partner_benefit1, color: "#1DA1F2" },
-    { icon: Package, title: t.partner_benefit2, color: "#F5C518" },
+    { icon: Package, title: t.partner_benefit2, color: "#1DA1F2" },
     { icon: HeartHandshake, title: t.partner_benefit3, color: "#FF4D4D" },
     { icon: TrendingUp, title: t.partner_benefit4, color: "#1DA1F2" },
   ];
@@ -170,7 +170,7 @@ export default function BecomePartner() {
               </div>
 
               <motion.button type="submit" disabled={status === "loading"}
-                className="flex items-center justify-center gap-2 w-full bg-[#F5C518] text-[#0B1F3B] font-black py-4 rounded-xl hover:bg-[#e0b314] transition-colors disabled:opacity-60 text-sm"
+                className="flex items-center justify-center gap-2 w-full bg-[#1DA1F2] text-white font-bold py-4 rounded-xl hover:bg-[#1a8fd6] transition-colors disabled:opacity-60 text-sm"
                 whileHover={{ scale: 1.01 }} whileTap={{ scale: 0.99 }}
                 data-testid="partner-submit-btn">
                 <Send size={16} />
