@@ -84,7 +84,15 @@
 
 ## What's Been Implemented
 
-### 2026-02 — Design Polish
+### 2025-12 — Social Proof & Conversion Optimization
+- **NEW Pricing Section**: ₹999 crossed → ₹699 offer price with "LIMITED OFFER" badge
+- **Stock Counter**: "Only for 1st 500 customers" with progress bar (189/500 left)
+- **Dynamic Notifications**: 22 cycling business messages (purchases, reviews, emergencies, orders)
+- **SEO Meta Tags**: Complete with description, keywords, Open Graph, Twitter cards
+- **WhatsApp Updated**: Contact number now +91 8088233803
+- **Multi-language**: EN/Kannada toggle fully functional across all pages
+
+### 2025-02 — Design Polish
 - Replaced Barlow Condensed with Space Grotesk (professional, modern heading font)
 - Removed all yellow/gold (#F5C518) from UI — strict Navy + Electric Blue + Emergency Red palette
 - Removed uppercase from all main headings — cleaner, more readable
