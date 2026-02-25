@@ -125,7 +125,7 @@ export default function Navbar() {
                 href={RAZORPAY_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center justify-center gap-2 w-full bg-[#1DA1F2] text-white font-bold text-sm px-4 py-3 rounded-lg"
+                className="flex items-center justify-center gap-2 w-full bg-[#FF4D4D] text-white font-bold text-sm px-4 py-3 rounded-lg"
                 data-testid="mobile-buy-btn"
               >
                 <ShoppingCart size={16} />
