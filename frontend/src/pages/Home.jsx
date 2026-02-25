@@ -324,7 +324,7 @@ export default function Home() {
             >
               {[
                 { num: "01", title: t.usecase1, desc: t.usecase1_desc, color: "#FF4D4D" },
-                { num: "02", title: t.usecase2, desc: t.usecase2_desc, color: "#F5C518" },
+                { num: "02", title: t.usecase2, desc: t.usecase2_desc, color: "#1DA1F2" },
                 { num: "03", title: t.usecase3, desc: t.usecase3_desc, color: "#1DA1F2" },
               ].map((uc) => (
                 <motion.div key={uc.num} variants={fadeUp} className="glass-card p-5 flex items-start gap-4">
@@ -426,52 +426,120 @@ export default function Home() {
       </section>
 
       {/* ── PRICING CTA ──────────────────────────────────── */}
-      <section className="py-20 sm:py-28 px-4 sm:px-6 lg:px-8 relative overflow-hidden bg-[#0B1F3B]/40">
-        {/* BG Glow */}
+      <section className="py-20 sm:py-28 px-4 sm:px-6 lg:px-8 relative overflow-hidden bg-[#020617]">
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] rounded-full bg-[#1DA1F2]/5 blur-3xl pointer-events-none" />
 
-        <div className="relative max-w-2xl mx-auto">
+        <div className="relative max-w-md mx-auto">
           <motion.div
-            initial={{ opacity: 0, scale: 0.95 }}
-            whileInView={{ opacity: 1, scale: 1 }}
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.7 }}
-            className="glass-card p-8 sm:p-12 text-center glow-blue"
+            className="relative rounded-2xl overflow-visible"
+            style={{ background: "linear-gradient(135deg, #0d1b35, #0a1628)", border: "1px solid rgba(29,161,242,0.3)" }}
           >
-            {/* Price */}
-            <div className="mb-2">
-              <span className="text-white/40 text-sm line-through mr-2">₹1,499</span>
-              <span className="text-[#1DA1F2] text-xs font-bold bg-[#1DA1F2]/10 border border-[#1DA1F2]/20 px-2 py-0.5 rounded">LAUNCH OFFER</span>
+            {/* LIMITED OFFER Pill */}
+            <div className="absolute -top-4 left-1/2 -translate-x-1/2 z-10">
+              <span className="bg-[#FF4D4D] text-white font-black text-sm px-6 py-2 rounded-full shadow-[0_0_25px_rgba(255,77,77,0.5)] whitespace-nowrap tracking-wide">
+                LIMITED OFFER
+              </span>
             </div>
-            <div className="text-6xl sm:text-7xl font-heading font-black text-[#1DA1F2] mb-1">{t.price_amount}</div>
-            <div className="text-white/50 text-sm mb-2">{t.price_sub}</div>
-            <div className="text-[#1DA1F2] font-semibold text-sm mb-8">{t.price_validity}</div>
 
-            {/* Includes */}
-            <div className="grid grid-cols-2 gap-3 mb-8">
-              {includes.map((inc) => (
-                <div key={inc} className="flex items-center gap-2 text-white/60 text-xs bg-white/5 rounded-lg px-3 py-2">
-                  <CheckCircle size={13} className="text-[#1DA1F2] flex-shrink-0" />
-                  <span>{inc}</span>
+            <div className="p-7 pt-10">
+              {/* Title */}
+              <h3 className="font-heading font-bold text-lg text-white text-center mb-5 tracking-tight">
+                QR-ResQ Emergency Contact Label
+              </h3>
+
+              {/* Price */}
+              <div className="text-center mb-1">
+                <span className="text-white/40 line-through text-base">₹999</span>
+              </div>
+              <div className="text-center mb-1 leading-none">
+                <span className="text-[#1DA1F2] font-heading font-black text-6xl sm:text-7xl">₹699</span>
+              </div>
+              <p className="text-center text-[#1DA1F2] text-sm font-semibold mb-4">Save ₹300 (30% OFF)</p>
+
+              {/* Stock Counter */}
+              <div className="bg-[#FF4D4D]/8 border border-[#FF4D4D]/25 rounded-xl p-3 mb-5">
+                <p className="text-white/60 text-xs text-center mb-2">Only for 1st 500 customers</p>
+                <div className="flex items-center gap-3">
+                  <div className="flex-1 h-2 bg-white/10 rounded-full overflow-hidden">
+                    <div className="h-full rounded-full bg-gradient-to-r from-[#FF4D4D] to-[#FF7070]" style={{ width: "62.2%" }} />
+                  </div>
+                  <span className="text-[#FF4D4D] font-bold text-sm whitespace-nowrap">189/500 left</span>
                 </div>
-              ))}
+              </div>
+
+              {/* Divider */}
+              <div className="border-t border-white/8 mb-5" />
+
+              {/* What's Included */}
+              <div className="mb-5">
+                <p className="text-white font-semibold text-sm mb-3">What's Included:</p>
+                <ul className="space-y-2.5">
+                  {[
+                    "Premium weatherproof vinyl label",
+                    "Lifetime cloud storage",
+                    "3 emergency contact slots",
+                    "Privacy encrypted system",
+                    "24/7 QR code access",
+                    "3+ years durability",
+                    "Easy online registration",
+                    "Free shipping in Karnataka",
+                  ].map((item) => (
+                    <li key={item} className="flex items-center gap-2.5 text-white/70 text-sm">
+                      <CheckCircle size={14} className="text-[#1DA1F2] flex-shrink-0" />
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              {/* Guarantees */}
+              <div className="bg-white/4 rounded-xl p-4 mb-5 space-y-2.5">
+                <div className="flex items-center gap-2.5 text-white/60 text-sm">
+                  <Shield size={14} className="text-[#1DA1F2] flex-shrink-0" />
+                  30-day money-back guarantee
+                </div>
+                <div className="flex items-center gap-2.5 text-white/60 text-sm">
+                  <Truck size={14} className="text-[#1DA1F2] flex-shrink-0" />
+                  3-5 days delivery across Karnataka
+                </div>
+              </div>
+
+              {/* CTA */}
+              <motion.a
+                href={RAZORPAY_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center justify-center gap-2 w-full bg-[#FF4D4D] text-white font-black text-base py-4 rounded-xl hover:bg-[#e03e3e] transition-all shadow-[0_0_30px_rgba(255,77,77,0.4)]"
+                whileHover={{ scale: 1.02 }}
+                whileTap={{ scale: 0.98 }}
+                data-testid="pricing-buy-btn"
+              >
+                Order Now — Protect Your Family <ArrowRight size={18} />
+              </motion.a>
+
+              <p className="text-center text-[#1DA1F2] text-xs mt-3 font-semibold">
+                ✓ In Stock — Ships Tomorrow
+              </p>
             </div>
-
-            <motion.a
-              href={RAZORPAY_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center justify-center gap-2 w-full bg-[#FF4D4D] text-white font-black text-lg py-5 rounded-xl hover:bg-[#e03e3e] transition-all shadow-[0_0_40px_rgba(255,77,77,0.4)]"
-              whileHover={{ scale: 1.02 }}
-              whileTap={{ scale: 0.98 }}
-              data-testid="pricing-buy-btn"
-            >
-              <ShieldAlert size={22} />
-              {t.price_cta}
-            </motion.a>
-
-            <p className="text-white/30 text-xs mt-4">Secure payment via Razorpay • Delivered across Karnataka</p>
           </motion.div>
+
+          {/* Stats Row */}
+          <div className="grid grid-cols-3 gap-4 mt-8 text-center">
+            {[
+              { num: "5,000+", label: "Happy Customers" },
+              { num: "4.9/5", label: "Avg Rating" },
+              { num: "234", label: "Emergencies Handled" },
+            ].map((s) => (
+              <div key={s.label}>
+                <div className="text-xl sm:text-2xl font-heading font-black text-[#1DA1F2]">{s.num}</div>
+                <div className="text-white/40 text-[10px] uppercase tracking-wider mt-0.5">{s.label}</div>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
     </div>
