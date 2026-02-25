@@ -111,7 +111,7 @@ export default function FAQ() {
                 href={RAZORPAY_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 bg-[#1DA1F2] text-white font-bold text-sm px-5 py-2.5 rounded-lg hover:bg-[#1a8fd6] transition-colors"
+                className="inline-flex items-center gap-2 bg-[#FF4D4D] text-white font-bold text-sm px-5 py-2.5 rounded-lg hover:bg-[#e03e3e] transition-colors"
                 data-testid="faq-buy-btn"
               >
                 <ShieldAlert size={14} /> Buy Now ₹999

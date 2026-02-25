@@ -129,7 +129,7 @@ export default function Media() {
             <p className="text-white/50 text-sm mb-5">For press inquiries, media kits, or interview requests, please contact us.</p>
             <a
               href="/contact"
-              className="inline-flex items-center gap-2 bg-[#1DA1F2] text-white font-bold text-sm px-6 py-3 rounded-xl hover:bg-[#1a8fd6] transition-colors"
+              className="inline-flex items-center gap-2 bg-[#FF4D4D] text-white font-bold text-sm px-6 py-3 rounded-xl hover:bg-[#e03e3e] transition-colors"
               data-testid="press-contact-btn"
             >
               Media Enquiry

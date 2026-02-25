@@ -170,7 +170,7 @@ export default function BecomePartner() {
               </div>
 
               <motion.button type="submit" disabled={status === "loading"}
-                className="flex items-center justify-center gap-2 w-full bg-[#1DA1F2] text-white font-bold py-4 rounded-xl hover:bg-[#1a8fd6] transition-colors disabled:opacity-60 text-sm"
+                className="flex items-center justify-center gap-2 w-full bg-[#FF4D4D] text-white font-bold py-4 rounded-xl hover:bg-[#e03e3e] transition-colors disabled:opacity-60 text-sm"
                 whileHover={{ scale: 1.01 }} whileTap={{ scale: 0.99 }}
                 data-testid="partner-submit-btn">
                 <Send size={16} />

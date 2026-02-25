@@ -96,7 +96,7 @@ export default function UserGuide() {
               href={RAZORPAY_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-[#1DA1F2] text-white font-black px-8 py-4 rounded-xl hover:bg-[#1a8fd6] transition-all glow-blue"
+              className="inline-flex items-center gap-2 bg-[#FF4D4D] text-white font-black px-8 py-4 rounded-xl hover:bg-[#e03e3e] transition-all shadow-[0_0_25px_rgba(255,77,77,0.4)]"
               data-testid="guide-buy-btn"
             >
               <ShoppingCart size={18} /> Order Now — ₹999
