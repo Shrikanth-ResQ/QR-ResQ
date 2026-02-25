@@ -98,7 +98,7 @@ export default function FAQ() {
             viewport={{ once: true }}
             className="mt-12 glass-card p-8 text-center"
           >
-            <h3 className="font-heading font-bold text-2xl uppercase mb-2 text-white">Still Have Questions?</h3>
+            <h3 className="font-heading font-bold text-2xl tracking-tight mb-2 text-white">Still Have Questions?</h3>
             <p className="text-white/50 text-sm mb-5">Contact our support team — we reply within 24 hours.</p>
             <div className="flex flex-wrap justify-center gap-3">
               <a
