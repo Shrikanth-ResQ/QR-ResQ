@@ -461,7 +461,7 @@ export default function Home() {
               href={RAZORPAY_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center justify-center gap-2 w-full bg-[#1DA1F2] text-white font-black text-lg py-5 rounded-xl hover:bg-[#1a8fd6] transition-all shadow-[0_0_40px_rgba(29,161,242,0.4)]"
+              className="flex items-center justify-center gap-2 w-full bg-[#FF4D4D] text-white font-black text-lg py-5 rounded-xl hover:bg-[#e03e3e] transition-all shadow-[0_0_40px_rgba(255,77,77,0.4)]"
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
               data-testid="pricing-buy-btn"
