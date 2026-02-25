@@ -12,7 +12,7 @@ export default function StickyMobileCTA() {
         href={RAZORPAY_URL}
         target="_blank"
         rel="noopener noreferrer"
-        className="flex items-center justify-center gap-2 w-full py-4 rounded-xl bg-[#1DA1F2] text-white font-black text-base shadow-[0_0_30px_rgba(29,161,242,0.5)] active:scale-95 transition-transform"
+        className="flex items-center justify-center gap-2 w-full py-4 rounded-xl bg-[#FF4D4D] text-white font-black text-base shadow-[0_0_30px_rgba(255,77,77,0.5)] active:scale-95 transition-transform"
         data-testid="sticky-cta-btn"
       >
         <ShoppingCart size={18} />
