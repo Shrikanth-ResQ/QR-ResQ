@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import {
   ShieldAlert, QrCode, Phone, Clock, Lock,
   Car, PhoneCall, CheckCircle, Star, ArrowRight,
-  Zap, Users, Award, MapPin
+  Zap, Users, Award, MapPin, Shield, Truck
 } from "lucide-react";
 import { useLanguage } from "../context/LanguageContext";
 import RainEffect from "../components/RainEffect";

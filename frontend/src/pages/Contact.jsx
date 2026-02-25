@@ -6,7 +6,7 @@ import axios from "axios";
 
 const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
 const INSTAGRAM_URL = "https://www.instagram.com/qrresq/?__pwa=1";
-const WHATSAPP_URL = "https://wa.me/919000000000?text=Hi%2C%20I%20need%20help%20with%20QR-ResQ";
+const WHATSAPP_URL = "https://wa.me/918088233803?text=Hi%2C%20I%20need%20help%20with%20QR-ResQ";
 
 const fadeUp = { hidden: { opacity: 0, y: 20 }, visible: { opacity: 1, y: 0, transition: { duration: 0.5 } } };
 const stagger = { hidden: {}, visible: { transition: { staggerChildren: 0.1 } } };
