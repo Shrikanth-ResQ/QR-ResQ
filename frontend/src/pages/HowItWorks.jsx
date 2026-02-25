@@ -116,7 +116,7 @@ export default function HowItWorks() {
                       <div className="text-6xl font-heading font-black" style={{ color: step.color }}>₹999</div>
                       <div className="text-white/50 text-sm mt-2">One-time payment</div>
                       <a href={RAZORPAY_URL} target="_blank" rel="noopener noreferrer"
-                        className="mt-4 inline-flex items-center gap-2 bg-[#1DA1F2] text-white font-bold px-6 py-3 rounded-xl text-sm"
+                        className="mt-4 inline-flex items-center gap-2 bg-[#FF4D4D] text-white font-bold px-6 py-3 rounded-xl text-sm"
                         data-testid="hiw-buy-btn">
                         Order Now <ArrowRight size={14} />
                       </a>
@@ -206,7 +206,7 @@ export default function HowItWorks() {
           href={RAZORPAY_URL}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center gap-2 bg-[#1DA1F2] text-white font-black text-lg px-10 py-5 rounded-xl glow-blue hover:bg-[#1a8fd6] transition-all"
+          className="inline-flex items-center gap-2 bg-[#FF4D4D] text-white font-black text-lg px-10 py-5 rounded-xl shadow-[0_0_30px_rgba(255,77,77,0.4)] hover:bg-[#e03e3e] transition-all"
           whileHover={{ scale: 1.03 }}
           whileTap={{ scale: 0.97 }}
           data-testid="hiw-bottom-cta"
