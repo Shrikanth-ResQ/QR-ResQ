@@ -95,7 +95,7 @@ export default function Home() {
                   href={RAZORPAY_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center gap-2 bg-[#1DA1F2] text-white font-bold px-7 py-4 rounded-xl text-sm sm:text-base hover:bg-[#1a8fd6] transition-all glow-blue"
+                  className="flex items-center gap-2 bg-[#FF4D4D] text-white font-bold px-7 py-4 rounded-xl text-sm sm:text-base hover:bg-[#e03e3e] transition-all shadow-[0_0_30px_rgba(255,77,77,0.4)]"
                   whileHover={{ scale: 1.03 }}
                   whileTap={{ scale: 0.97 }}
                   data-testid="hero-buy-btn"
@@ -150,7 +150,7 @@ export default function Home() {
                     className="w-full rounded-xl"
                   />
                   {/* Genuine Badge */}
-                  <div className="absolute -top-3 -right-3 bg-[#1DA1F2] text-white font-bold text-xs px-3 py-1 rounded-full shadow-lg">
+                  <div className="absolute -top-3 -right-3 bg-[#FF4D4D] text-white font-bold text-xs px-3 py-1 rounded-full shadow-lg">
                     GENUINE
                   </div>
                   {/* Price Badge */}
